@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>ProctorQuiz</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <!-- WebGazer CDN -->
+  <script src="https://webgazer.cs.brown.edu/webgazer.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>ProctorQuiz</h1>
+
+    <div class="box">
+      <h2>Login</h2>
+      <form action="php/login.php" method="POST">
+        <input name="username" placeholder="Username" required />
+        <input name="password" type="password" placeholder="Password" required />
+        <button type="submit">Login</button>
+      </form>
+    </div>
+
+    <div class="box">
+      <h2>Register</h2>
+      <form action="php/register.php" method="POST">
+        <input name="username" placeholder="Choose username" required />
+        <input name="password" type="password" placeholder="Choose password" required />
+        <button type="submit">Register</button>
+      </form>
+    </div>
+
+    <div style="margin-top:18px; text-align:center;">
+      <a href="php/admin_login.php">Admin login</a> &nbsp;|&nbsp;
+      <a href="php/quiz.php">Start Quiz (after login)</a>
+    </div>
+  </div>
+</body>
+</html>
